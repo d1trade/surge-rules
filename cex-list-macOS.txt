@@ -36,7 +36,7 @@ DOMAIN-SUFFIX,poly.network
 DOMAIN-SUFFIX,zkscan.io
 DOMAIN-SUFFIX,zksync.io
 DOMAIN-SUFFIX,boba.network
-DOMAIN-SUFFIX,biget.com
+DOMAIN-SUFFIX,bitget.com
 DOMAIN-SUFFIX,tapbit.com
 DOMAIN-SUFFIX,dipcoin.io
 

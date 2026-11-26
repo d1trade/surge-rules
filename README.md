@@ -8,10 +8,10 @@
 
 | 文件 | 规则数 | 说明 |
 |---|---|---|
-| `crypto-rules.list` | 260 | 交易所、钱包、链上服务的域名规则。macOS、iOS、Clash 共用这一份，不再分平台 |
+| `crypto-rules.list` | 267 | 交易所、钱包、链上服务的域名规则。macOS、iOS、Clash 共用这一份，不再分平台 |
 | `surge-original-crypto-list.txt` | 251 | 最初的规则来源，留档对照 |
 
-规则按类别分段：Forum、Exchange、各交易所（Binance / OKX / Huobi / Gate / Mexc …）、Analysis、Pool、Metamask、NFT、IPFS、Lightning、Token、Dapp 等。绝大多数是 `DOMAIN-SUFFIX`，少量 `DOMAIN-KEYWORD` 和 `PROCESS-NAME`。
+规则按类别分段：Forum、Exchange、各交易所（Binance / OKX / Huobi / Gate / Mexc / Hyperliquid …）、Analysis、Pool、Metamask、NFT、IPFS、Lightning、Token、Dapp 等。绝大多数是 `DOMAIN-SUFFIX`，少量 `DOMAIN-KEYWORD` 和 `PROCESS-NAME`。
 
 ## 引用方法
 
